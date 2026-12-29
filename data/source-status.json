@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T20:53:16.974366Z",
+  "generated_at": "2026-12-29T03:45:30.201381Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
       "item_count": 242,
-      "duration_ms": 9113,
+      "duration_ms": 28294,
       "error": null
     },
     {
       "site_id": "agihunt",
       "site_name": "AGI HUNT",
       "ok": true,
-      "item_count": 136,
-      "duration_ms": 1616,
+      "item_count": 112,
+      "duration_ms": 11404,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "Curated Media",
       "ok": true,
       "item_count": 33,
-      "duration_ms": 13147,
+      "duration_ms": 12434,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 16,
-      "duration_ms": 194,
+      "duration_ms": 164,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 469,
+      "duration_ms": 247,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 326,
+      "duration_ms": 345,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 181357,
+      "duration_ms": 181823,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -62,23 +62,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 458,
+      "duration_ms": 837,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 73,
-      "duration_ms": 3384,
+      "item_count": 75,
+      "duration_ms": 584,
       "error": null
     },
     {
       "site_id": "hackernews",
       "site_name": "Hacker News",
       "ok": true,
-      "item_count": 6,
-      "duration_ms": 13062,
+      "item_count": 1,
+      "duration_ms": 6810,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "AI HubToday",
       "ok": true,
       "item_count": 47,
-      "duration_ms": 617,
+      "duration_ms": 451,
       "error": null
     },
     {
@@ -94,23 +94,23 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1658,
+      "duration_ms": 1334,
       "error": null
     },
     {
       "site_id": "aihot",
       "site_name": "AI HOT",
-      "ok": true,
-      "item_count": 74,
-      "duration_ms": 14033,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 32598,
+      "error": "AI HOT API failed (522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/api/v1/items?mode=selected&window=7d&by=published&limit=100); AI HOT RSS fallbacks failed: https://aihot.news/feed.xml: 522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml; https://aihot.news/feed/full.xml: 522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed/full.xml"
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 121,
-      "duration_ms": 1593,
+      "duration_ms": 1300,
       "error": null
     },
     {
@@ -118,7 +118,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 239,
+      "duration_ms": 237,
       "error": null
     },
     {
@@ -126,15 +126,15 @@
       "site_name": "WaytoAGI",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 9333,
+      "duration_ms": 6351,
       "error": null
     },
     {
       "site_id": "github_rising_stars",
       "site_name": "GitHub Rising Stars",
       "ok": true,
-      "item_count": 47,
-      "duration_ms": 3757,
+      "item_count": 49,
+      "duration_ms": 1790,
       "error": null
     },
     {
@@ -143,7 +143,7 @@
       "ok": true,
       "partial_failures": 0,
       "item_count": 1932,
-      "duration_ms": 4987,
+      "duration_ms": 3878,
       "error": null,
       "feed_count": 10,
       "effective_feed_count": 10,
@@ -153,15 +153,16 @@
       "replaced_feed_count": 0
     }
   ],
-  "successful_sites": 17,
+  "successful_sites": 16,
   "failed_sites": [
-    "iris"
+    "iris",
+    "aihot"
   ],
   "zero_item_sites": [],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 3183,
-  "items_before_topic_filter": 661,
-  "items_in_24h": 299,
+  "fetched_raw_items": 3082,
+  "items_before_topic_filter": 623,
+  "items_in_24h": 271,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
@@ -181,7 +182,7 @@
         "effective_feed_url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 448,
+        "duration_ms": 120,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -196,7 +197,7 @@
         "effective_feed_url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 209,
+        "duration_ms": 105,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -211,7 +212,7 @@
         "effective_feed_url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 145,
+        "duration_ms": 84,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -226,7 +227,7 @@
         "effective_feed_url": "https://www.infoq.cn/feed",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 1293,
+        "duration_ms": 1372,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -241,7 +242,7 @@
         "effective_feed_url": "https://news.microsoft.com/source/topics/ai/feed/",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 165,
+        "duration_ms": 66,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -256,7 +257,7 @@
         "effective_feed_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 808,
+        "duration_ms": 566,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -271,7 +272,7 @@
         "effective_feed_url": "https://openai.com/news/rss.xml",
         "ok": true,
         "item_count": 1492,
-        "duration_ms": 1160,
+        "duration_ms": 652,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -286,7 +287,7 @@
         "effective_feed_url": "https://simonwillison.net/atom/everything/",
         "ok": true,
         "item_count": 30,
-        "duration_ms": 102,
+        "duration_ms": 142,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -301,7 +302,7 @@
         "effective_feed_url": "https://www.wired.com/feed/tag/ai/latest/rss",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 46,
+        "duration_ms": 108,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -316,7 +317,7 @@
         "effective_feed_url": "https://baoyu.io/feed.xml",
         "ok": true,
         "item_count": 50,
-        "duration_ms": 611,
+        "duration_ms": 663,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -347,7 +348,7 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-12-28",
+    "generated_date_utc": "2026-12-29",
     "disabled_reason": "no_bearer_token"
   },
   "socialdata": {
@@ -372,7 +373,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": null,
     "last_success_at": null,
-    "generated_date_utc": "2026-12-28",
+    "generated_date_utc": "2026-12-29",
     "disabled_reason": "no_api_key"
   },
   "tikhub": {
@@ -397,7 +398,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": null,
     "last_success_at": null,
-    "generated_date_utc": "2026-12-28",
+    "generated_date_utc": "2026-12-29",
     "disabled_reason": "no_api_key"
   }
 }
